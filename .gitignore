@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.temp
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# cache
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ruff_cache/
+
+# build artifacts
+*.pyc
+*.pyo
+*.so
+*.dll
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# project specific
+data/logs/
+data/tmp/
+score.json

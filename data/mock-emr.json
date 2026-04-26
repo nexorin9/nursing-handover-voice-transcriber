@@ -1,0 +1,663 @@
+{
+  "patients": [
+    {
+      "patientId": "PT-EMR-001",
+      "patientName": "李明",
+      "gender": "男",
+      "age": 58,
+      "bedNumber": "3",
+      "department": "心内科",
+      "admissionDate": "2026-04-15",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-001",
+          "diagnosisName": "急性心肌梗死",
+          "diagnosisCode": "I21.9",
+          "diagnosisDate": "2026-04-15",
+          "diagnosisType": "主诊断",
+          "severity": "重"
+        },
+        {
+          "diagnosisId": "DX-002",
+          "diagnosisName": "心律失常",
+          "diagnosisCode": "I49.9",
+          "diagnosisDate": "2026-04-15",
+          "diagnosisType": "疑诊",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-001",
+          "testName": "肌钙蛋白I",
+          "testValue": 0.8,
+          "unit": "ng/mL",
+          "referenceRange": "0-0.04",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-16"
+        },
+        {
+          "testId": "LAB-002",
+          "testName": "肌红蛋白",
+          "testValue": 120,
+          "unit": "ng/mL",
+          "referenceRange": "0-70",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-16"
+        },
+        {
+          "testId": "LAB-003",
+          "testName": "血糖",
+          "testValue": 15.6,
+          "unit": "mmol/L",
+          "referenceRange": "3.9-6.1",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-004",
+          "testName": "血红蛋白",
+          "testValue": 145,
+          "unit": "g/L",
+          "referenceRange": "130-175",
+          "isAbnormal": false,
+          "testDate": "2026-04-16"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-001",
+          "drugName": "阿司匹林肠溶片",
+          "dosage": "100mg",
+          "frequency": "qd",
+          "route": "口服",
+          "startDate": "2026-04-15",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-002",
+          "drugName": "酒石酸美托洛尔片",
+          "dosage": "25mg",
+          "frequency": "bid",
+          "route": "口服",
+          "startDate": "2026-04-15",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-003",
+          "drugName": "硝酸甘油片",
+          "dosage": "0.5mg",
+          "frequency": "prn",
+          "route": "舌下含服",
+          "startDate": "2026-04-15",
+          "status": "在用"
+        }
+      ],
+      "allergies": ["青霉素"]
+    },
+    {
+      "patientId": "PT-EMR-002",
+      "patientName": "王芳",
+      "gender": "女",
+      "age": 65,
+      "bedNumber": "5",
+      "department": "内分泌科",
+      "admissionDate": "2026-04-10",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-003",
+          "diagnosisName": "糖尿病",
+          "diagnosisCode": "E11.9",
+          "diagnosisDate": "2026-04-10",
+          "diagnosisType": "主诊断",
+          "severity": "中"
+        },
+        {
+          "diagnosisId": "DX-004",
+          "diagnosisName": "糖尿病肾病",
+          "diagnosisCode": "E11.2",
+          "diagnosisDate": "2026-04-12",
+          "diagnosisType": "副诊断",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-005",
+          "testName": "血糖",
+          "testValue": 18.9,
+          "unit": "mmol/L",
+          "referenceRange": "3.9-6.1",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-006",
+          "testName": "糖化血红蛋白",
+          "testValue": 9.5,
+          "unit": "%",
+          "referenceRange": "4-6",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-10"
+        },
+        {
+          "testId": "LAB-007",
+          "testName": "肌酐",
+          "testValue": 156,
+          "unit": "μmol/L",
+          "referenceRange": "44-133",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-008",
+          "testName": "尿素氮",
+          "testValue": 10.2,
+          "unit": "mmol/L",
+          "referenceRange": "2.6-7.5",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-004",
+          "drugName": "甘精胰岛素注射液",
+          "dosage": "20IU",
+          "frequency": "qn",
+          "route": "皮下",
+          "startDate": "2026-04-10",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-005",
+          "drugName": "盐酸二甲双胍片",
+          "dosage": "0.5g",
+          "frequency": "bid",
+          "route": "口服",
+          "startDate": "2026-04-10",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-003",
+      "patientName": "王芳",
+      "gender": "女",
+      "age": 65,
+      "bedNumber": "6",
+      "department": "内分泌科",
+      "admissionDate": "2026-04-10",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-003-6",
+          "diagnosisName": "糖尿病",
+          "diagnosisCode": "E11.9",
+          "diagnosisDate": "2026-04-10",
+          "diagnosisType": "主诊断",
+          "severity": "中"
+        },
+        {
+          "diagnosisId": "DX-004-6",
+          "diagnosisName": "糖尿病肾病",
+          "diagnosisCode": "E11.2",
+          "diagnosisDate": "2026-04-12",
+          "diagnosisType": "副诊断",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-005-6",
+          "testName": "血糖",
+          "testValue": 16.2,
+          "unit": "mmol/L",
+          "referenceRange": "3.9-6.1",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-006-6",
+          "testName": "肌酐",
+          "testValue": 142,
+          "unit": "μmol/L",
+          "referenceRange": "44-133",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-004-6",
+          "drugName": "胰岛素泵",
+          "dosage": "持续",
+          "frequency": "持续",
+          "route": "皮下",
+          "startDate": "2026-04-11",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-004",
+      "patientName": "王芳",
+      "gender": "女",
+      "age": 65,
+      "bedNumber": "7",
+      "department": "内分泌科",
+      "admissionDate": "2026-04-10",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-003-7",
+          "diagnosisName": "糖尿病",
+          "diagnosisCode": "E11.9",
+          "diagnosisDate": "2026-04-10",
+          "diagnosisType": "主诊断",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-005-7",
+          "testName": "血糖",
+          "testValue": 14.5,
+          "unit": "mmol/L",
+          "referenceRange": "3.9-6.1",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-004-7",
+          "drugName": "胰岛素泵",
+          "dosage": "持续",
+          "frequency": "持续",
+          "route": "皮下",
+          "startDate": "2026-04-11",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-005",
+      "patientName": "张伟",
+      "gender": "男",
+      "age": 72,
+      "bedNumber": "8",
+      "department": "呼吸内科",
+      "admissionDate": "2026-04-12",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-005",
+          "diagnosisName": "肺部感染",
+          "diagnosisCode": "J18.9",
+          "diagnosisDate": "2026-04-12",
+          "diagnosisType": "主诊断",
+          "severity": "重"
+        },
+        {
+          "diagnosisId": "DX-006",
+          "diagnosisName": "呼吸衰竭",
+          "diagnosisCode": "J96.9",
+          "diagnosisDate": "2026-04-14",
+          "diagnosisType": "副诊断",
+          "severity": "重"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-009",
+          "testName": "白细胞计数",
+          "testValue": 14.5,
+          "unit": "×10⁹/L",
+          "referenceRange": "3.5-9.5",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-16"
+        },
+        {
+          "testId": "LAB-010",
+          "testName": "降钙素原",
+          "testValue": 2.5,
+          "unit": "ng/mL",
+          "referenceRange": "0-0.5",
+          "isAbnormal": true,
+          "abnormalFlag": "↑↑",
+          "testDate": "2026-04-16"
+        },
+        {
+          "testId": "LAB-011",
+          "testName": "血氧饱和度",
+          "testValue": 95,
+          "unit": "%",
+          "referenceRange": "95-100",
+          "isAbnormal": false,
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-006",
+          "drugName": "头孢哌酮舒巴坦",
+          "dosage": "2g",
+          "frequency": "q8h",
+          "route": "静脉",
+          "startDate": "2026-04-12",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-007",
+          "drugName": "氨溴索注射液",
+          "dosage": "30mg",
+          "frequency": "bid",
+          "route": "静脉",
+          "startDate": "2026-04-12",
+          "status": "在用"
+        }
+      ],
+      "allergies": ["头孢类"]
+    },
+    {
+      "patientId": "PT-EMR-006",
+      "patientName": "刘小红",
+      "gender": "女",
+      "age": 45,
+      "bedNumber": "10",
+      "department": "普外科",
+      "admissionDate": "2026-04-14",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-007",
+          "diagnosisName": "甲状腺结节",
+          "diagnosisCode": "E04.9",
+          "diagnosisDate": "2026-04-14",
+          "diagnosisType": "主诊断",
+          "severity": "轻"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-012",
+          "testName": "血常规",
+          "testValue": 4.8,
+          "unit": "×10⁹/L",
+          "referenceRange": "4-10",
+          "isAbnormal": false,
+          "testDate": "2026-04-15"
+        },
+        {
+          "testId": "LAB-013",
+          "testName": "凝血酶原时间",
+          "testValue": 12.5,
+          "unit": "秒",
+          "referenceRange": "11-15",
+          "isAbnormal": false,
+          "testDate": "2026-04-15"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-008",
+          "drugName": "左氧氟沙星片",
+          "dosage": "0.5g",
+          "frequency": "qd",
+          "route": "口服",
+          "startDate": "2026-04-15",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-007",
+      "patientName": "陈大爷",
+      "gender": "男",
+      "age": 78,
+      "bedNumber": "12",
+      "department": "神经内科",
+      "admissionDate": "2026-04-08",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-008",
+          "diagnosisName": "脑梗死后遗症",
+          "diagnosisCode": "I69.3",
+          "diagnosisDate": "2026-04-08",
+          "diagnosisType": "主诊断",
+          "severity": "重"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-014",
+          "testName": "体温",
+          "testValue": 37.8,
+          "unit": "℃",
+          "referenceRange": "36-37.3",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-015",
+          "testName": "白细胞计数",
+          "testValue": 11.2,
+          "unit": "×10⁹/L",
+          "referenceRange": "3.5-9.5",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-016",
+          "testName": "血压",
+          "testValue": "150/95",
+          "unit": "mmHg",
+          "referenceRange": "90-140/60-90",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-009",
+          "drugName": "阿司匹林肠溶片",
+          "dosage": "100mg",
+          "frequency": "qd",
+          "route": "口服",
+          "startDate": "2026-04-08",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-010",
+          "drugName": "阿托伐他汀钙片",
+          "dosage": "20mg",
+          "frequency": "qn",
+          "route": "口服",
+          "startDate": "2026-04-08",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-008",
+      "patientName": "赵阿姨",
+      "gender": "女",
+      "age": 52,
+      "bedNumber": "14",
+      "department": "肝胆外科",
+      "admissionDate": "2026-04-14",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-009",
+          "diagnosisName": "胆结石",
+          "diagnosisCode": "K80.2",
+          "diagnosisDate": "2026-04-14",
+          "diagnosisType": "主诊断",
+          "severity": "轻"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-017",
+          "testName": "肝功能",
+          "testValue": 35,
+          "unit": "U/L",
+          "referenceRange": "5-40",
+          "isAbnormal": false,
+          "testDate": "2026-04-15"
+        },
+        {
+          "testId": "LAB-018",
+          "testName": "总胆红素",
+          "testValue": 15.2,
+          "unit": "μmol/L",
+          "referenceRange": "3.4-20.5",
+          "isAbnormal": false,
+          "testDate": "2026-04-15"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-011",
+          "drugName": "注射用头孢呋辛钠",
+          "dosage": "1.5g",
+          "frequency": "bid",
+          "route": "静脉",
+          "startDate": "2026-04-14",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-009",
+      "patientName": "李娜",
+      "gender": "女",
+      "age": 40,
+      "bedNumber": "2",
+      "department": "消化内科",
+      "admissionDate": "2026-04-17",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-010",
+          "diagnosisName": "腹痛待查",
+          "diagnosisCode": "R10.9",
+          "diagnosisDate": "2026-04-17",
+          "diagnosisType": "疑诊",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-019",
+          "testName": "血常规",
+          "testValue": 6.5,
+          "unit": "×10⁹/L",
+          "referenceRange": "4-10",
+          "isAbnormal": false,
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-020",
+          "testName": "淀粉酶",
+          "testValue": 85,
+          "unit": "U/L",
+          "referenceRange": "28-100",
+          "isAbnormal": false,
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-012",
+          "drugName": "间苯三酚注射液",
+          "dosage": "40mg",
+          "frequency": "prn",
+          "route": "静脉",
+          "startDate": "2026-04-17",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    },
+    {
+      "patientId": "PT-EMR-010",
+      "patientName": "周建国",
+      "gender": "男",
+      "age": 62,
+      "bedNumber": "1",
+      "department": "呼吸内科",
+      "admissionDate": "2026-04-16",
+      "diagnoses": [
+        {
+          "diagnosisId": "DX-011",
+          "diagnosisName": "慢阻肺急性加重",
+          "diagnosisCode": "J44.1",
+          "diagnosisDate": "2026-04-16",
+          "diagnosisType": "主诊断",
+          "severity": "中"
+        }
+      ],
+      "labResults": [
+        {
+          "testId": "LAB-021",
+          "testName": "血气pH",
+          "testValue": 7.35,
+          "unit": "",
+          "referenceRange": "7.35-7.45",
+          "isAbnormal": false,
+          "testDate": "2026-04-17"
+        },
+        {
+          "testId": "LAB-022",
+          "testName": "二氧化碳分压",
+          "testValue": 48,
+          "unit": "mmHg",
+          "referenceRange": "35-45",
+          "isAbnormal": true,
+          "abnormalFlag": "↑",
+          "testDate": "2026-04-17"
+        }
+      ],
+      "medications": [
+        {
+          "medicationId": "MED-013",
+          "drugName": "布地奈德福莫特罗粉吸入剂",
+          "dosage": "1吸",
+          "frequency": "bid",
+          "route": "吸入",
+          "startDate": "2026-04-16",
+          "status": "在用"
+        },
+        {
+          "medicationId": "MED-014",
+          "drugName": "噻托溴铵粉吸入剂",
+          "dosage": "1粒",
+          "frequency": "qd",
+          "route": "吸入",
+          "startDate": "2026-04-16",
+          "status": "在用"
+        }
+      ],
+      "allergies": []
+    }
+  ],
+  "generatedAt": "2026-04-17T20:00:00.000Z",
+  "version": "1.0.0"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "nursing-handover-voice-transcriber",
+  "version": "1.0.0",
+  "description": "护士交班语音转结构化记录与EMR联动系统",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nursing-handover": "dist/bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "cli": "node dist/bin/cli.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "nursing",
+    " handover",
+    " voice",
+    " transcriber",
+    " emr",
+    " healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

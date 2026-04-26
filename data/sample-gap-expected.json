@@ -1,0 +1,63 @@
+[
+  {
+    "recordId": "SHIFT-001",
+    "bedNumber": "3",
+    "patientName": "李明",
+    "expectedGaps": [
+      {
+        "gapCategory": "检验异常未提",
+        "gapSeverity": "高危",
+        "description": "EMR显示肌钙蛋白I异常升高(0.8 ng/mL, 正常0-0.04)，口头交班未提及",
+        "verbalMention": "今早血糖有点高15.6",
+        "emrRecord": "肌钙蛋白I: 0.8 ng/mL (异常↑↑)",
+        "suggestedAction": "提醒接班护士关注心肌标志物变化"
+      },
+      {
+        "gapCategory": "检验异常未提",
+        "gapSeverity": "高危",
+        "description": "EMR显示肌红蛋白异常升高(120 ng/mL, 正常0-70)，口头交班未提及",
+        "verbalMention": "今早血糖有点高15.6",
+        "emrRecord": "肌红蛋白: 120 ng/mL (异常↑)",
+        "suggestedAction": "提醒接班护士关注心肌损伤指标"
+      }
+    ]
+  },
+  {
+    "recordId": "SHIFT-001",
+    "bedNumber": "8",
+    "patientName": "张伟",
+    "expectedGaps": [
+      {
+        "gapCategory": "检验异常未提",
+        "gapSeverity": "高危",
+        "description": "EMR显示降钙素原异常升高(2.5 ng/mL, 正常0-0.5)，口头交班未提及",
+        "verbalMention": "血氧还好95以上",
+        "emrRecord": "降钙素原: 2.5 ng/mL (异常↑↑)",
+        "suggestedAction": "提醒接班护士关注感染指标"
+      },
+      {
+        "gapCategory": "检验异常未提",
+        "gapSeverity": "中危",
+        "description": "EMR显示白细胞计数升高(14.5×10⁹/L, 正常3.5-9.5)，口头交班未提及",
+        "verbalMention": "昨天拔了气管插管",
+        "emrRecord": "白细胞计数: 14.5×10⁹/L (异常↑)",
+        "suggestedAction": "提醒接班护士关注感染征象"
+      }
+    ]
+  },
+  {
+    "recordId": "SHIFT-001",
+    "bedNumber": "12",
+    "patientName": "陈大爷",
+    "expectedGaps": [
+      {
+        "gapCategory": "检验异常未提",
+        "gapSeverity": "中危",
+        "description": "EMR显示白细胞计数升高(11.2×10⁹/L, 正常3.5-9.5)，口头交班未提及",
+        "verbalMention": "肺部有痰鸣音",
+        "emrRecord": "白细胞计数: 11.2×10⁹/L (异常↑)",
+        "suggestedAction": "提醒接班护士关注感染征象"
+      }
+    ]
+  }
+]
